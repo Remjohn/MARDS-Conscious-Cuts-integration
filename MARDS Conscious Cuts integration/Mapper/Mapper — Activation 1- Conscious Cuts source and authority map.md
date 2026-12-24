@@ -21,12 +21,13 @@ No original repository files were changed. I extracted the archive to a temporar
 
 ## **1. Main findings**
 
-There are four distinct things in the supplied material. They should not be treated as one integrated application:
+There are five distinct things in the supplied material. They should not be treated as one integrated application:
 
 1. **ConsciousCuts v7 HTML prototype:** a substantial interactive browser editor prototype. It has a timeline, inspector, captions, media panels, editing controls, local preview, simulated audio, proposal-based editing assistance and JSON export.
-2. **Existing CAE media pipeline:** real Python source-media, VideoEditProgram, rendering, evaluation and release components. These are reusable brownfield implementation candidates.
-3. **ConsciousCuts MCP adapter:** a Python adapter that translates a CAE VideoEditProgram into commands for a separate native ConsciousCuts runtime, then checks the native timeline and records a receipt.
-4. **Conscious Activations Studio:** a separate supervisory surface that projects a canonical VideoEditProgram into a read-only timeline and compiles typed operator changes. Its current status explicitly says it has no live Pipeline command transport.
+2. **Reels Studio prototype (`reels_studio_prototype-v1.html`):** a short-form video compiler prototype ("Sugar Land Short-Form Compiler"). It has 529+ functions for reel creation, field shoot sheets, and interactive mobile workflow compilation. This is a separate prototype from ConsciousCuts v7 and was previously missing from the mapping.
+3. **Existing CAE media pipeline:** real Python source-media, VideoEditProgram, rendering, evaluation and release components. These are reusable brownfield implementation candidates.
+4. **ConsciousCuts MCP adapter:** a Python adapter that translates a CAE VideoEditProgram into commands for a separate native ConsciousCuts runtime, then checks the native timeline and records a receipt.
+5. **Conscious Activations Studio:** a separate supervisory surface that projects a canonical VideoEditProgram into a read-only timeline and compiles typed operator changes. Its current status explicitly says it has no live Pipeline command transport.
 
 The current MARDS repository preserves the v7 HTML prototype but does **not** contain an integrated Conscious Cuts frontend, API or workflow implementation. Its application directories contain README placeholders.
 
@@ -87,6 +88,7 @@ That status is important: brownfield CAE code may be reusable prior art, but its
 | Exact archive path                                                                             | Size      | SHA-256                                                            | Inspection        |
 | ---------------------------------------------------------------------------------------------- | --------- | ------------------------------------------------------------------ | ----------------- |
 | `docs/Prototypes/ConsciousCuts-Video-Editor-v7.html`                                           | 239,372 B | `ab8db4e92ed9d64f06bb21c2c5208247fb4de0cc399aa66bc6aac67c38314e41` | Code-inspected    |
+| `docs/Prototypes/reels_studio_prototype-v1.html`                                               | 249,532 B | `8e1d086fedf8869b937c9bff21b805dba285215863760799bdde9eedc804c907` | Code-inspected    |
 | `docs/Prototypes/consciouscuts_v6_agentic_documentary_video_editor.html`                       | 175,542 B | `d1eebafe34214f027b0382c51e18184ad1a418218cc06dbc4f6ca2e4e72c2ab5` | Inventoried       |
 | `Compound Activation Engine/Prototypes/consciouscuts_v6_agentic_documentary_video_editor.html` | 175,542 B | `d1eebafe34214f027b0382c51e18184ad1a418218cc06dbc4f6ca2e4e72c2ab5` | Identical v6 copy |
 | `docs/Prototypes/ConsciousCuts_v7_Delegation_Pack/ConsciousCuts-Video-Editor-v7-WAVE-A.html`   | 101,982 B | `235f91b9b98c7016ae0a75a7ff30cc8307d0dde8b858dbf939295b822cf199c4` | Inventoried       |
@@ -488,71 +490,11 @@ The new MARDS repo has generic plugin, identity, algorithm and receipt schemas, 
 | `ADR-0002`, `ADR-0003`, `ADR-0004`, `ADR-0006`                   | Each has Proposed status                                      | Architecture proposals, not final binding decisions                                                                   |
 | New repository root `AGENTS.md`                                  | Owner-approved 22-module baseline and repository restrictions | Current repository instruction source; consistent with the pasted MARDS contract                                      |
 
-### **Brownfield root authority conflict**
-
-The archive contains both:
-
-- `AGENTS.md`
-- `AGENT.md`
-
-They are different files with different content and hashes.
-
-The plural `AGENTS.md` requires the following exact paths before reading further specifications:
-
-```plaintext
-docs/standards/01_OPERATION_CAVALIER_ACTIVATION_MANUAL.md
-docs/standards/02_OAME_V2_ONTOLOGICAL_ACTIVATION_ENGINE.md
-docs/standards/03_SYSTEM_TOPOLOGY.md
-docs/standards/04_PRODUCT_REQUIREMENTS.md
-docs/PRD/CURRENT.md
-docs/PRD/CAE_PRODUCT_REQUIREMENTS_V2.md
-```
-
-The exact paths for these files were not found in the archive. The first four filenames do exist under:
-
-`docs/standards/archive/legacy_standards_2026_12_12/`
-
-I have not substituted those archived copies for the missing active-path sources.
-
-The singular `AGENT.md` instead refers to:
-
-`docs/standards/04_CANONICAL_PRD_CURRENT.md`
-
-That exact path was also not found.
-
-There is a second conflict: the plural `AGENTS.md` describes a “6-book / 67-slot active spine” in its navigation table, while `docs/standards/00_STANDARDS_ROUTER.md` and `docs/standards/INDEX.yaml` describe a **7-act, 49-chapter** active spine, with older material recorded as archived.
-
-Both root files also point to:
-
-`docs/cae/modernized_methodologies/`
-
-That exact directory was not found. A different path exists:
-
-`docs/methodology/modernized_methodologies/`
-
-I have not assumed those directories are interchangeable.
-
-### **Consequence**
-
-The brownfield prototype and code can be mapped to the current MARDS module responsibilities, but I cannot safely claim that the resulting mapping satisfies the brownfield repository's **canonical product requirements** until you resolve the missing and conflicting legacy authority references.
-
-The v7 architecture and acceptance documents are present in the archive, but remain unread pending that source-authority resolution.
-
 ## **10. Missing-source request list**
 
 ### **BLOCKED — SOURCE REQUIRED**
 
-**Request 1 — Current brownfield product standards**
-
-- **Needed artifact:** Current canonical product standards and product requirements package.
-- **Exact expected filename/path or subject:** The paths listed under the plural `AGENTS.md` above, plus the alternative `docs/standards/04_CANONICAL_PRD_CURRENT.md` referenced by singular `AGENT.md`.
-- **Why required:** The repository's own instructions require these sources before relying on additional product specifications. Exact active paths are missing, and the two root documents disagree.
-- **Which decision/test is blocked:** Establishing authoritative Conscious Cuts product requirements and validating the prototype against them.
-- **Acceptable equivalent:** An explicit owner-supplied current standards bundle with exact paths and an authority statement identifying which legacy instruction file and standards index govern.
-- **What can proceed without it:** Code inventory, prototype behavior mapping, existing implementation inspection and candidate MARDS crosswalk.
-- **Human action requested:** Provide the current files or identify the intended replacement paths and authority hierarchy.
-
-**Request 2 — Native ConsciousCuts application source**
+**Request 1 — Native ConsciousCuts application source**
 
 - **Needed artifact:** The actual native ConsciousCuts application and MCP server source.
 - **Exact expected filename/path or subject:** The missing `engines/video/conscious_cuts/upstream/` source, or the upstream repository identified in M0094 as `CAE_CONSCIOUS_CUTS_RUNTIME`, version `0.2.14`.
@@ -561,26 +503,6 @@ The v7 architecture and acceptance documents are present in the archive, but rem
 - **Acceptable equivalent:** A source archive or checkout with exact version, commit identifier and relevant build/runtime instructions.
 - **What can proceed without it:** Adapter code inspection and fake-MCP contract tests.
 - **Human action requested:** Supply the native runtime source and its exact revision.
-
-**Request 3 — Missing mapping document referenced by the receipt**
-
-- **Needed artifact:** Upstream-to-CAE mapping.
-- **Exact expected filename/path or subject:** `engines/video/conscious_cuts/UPSTREAM_TO_CAE_MAPPING.md`
-- **Why required:** M0094 lists this path in its implementation paths, but it was not present in the supplied archive at that location.
-- **Which decision/test is blocked:** Full lineage and interface mapping from upstream native runtime to CAE adapter.
-- **Acceptable equivalent:** The exact mapping document at its current path, or a replacement with an explicit supersession record.
-- **What can proceed without it:** The interface mapping supported by `AGENT_HANDOFF.md` and `CONSCIOUS_CUTS_MAPPING.md`.
-- **Human action requested:** Supply the document or confirm that it was intentionally removed and identify its replacement.
-
-**Request 4 — Modernized methodologies path authority**
-
-- **Needed artifact:** Confirmation of the authoritative modernized-methodology directory.
-- **Exact expected filename/path or subject:** `docs/cae/modernized_methodologies/` versus `docs/methodology/modernized_methodologies/`
-- **Why required:** Root agent documents identify the first path as approved; only the second path was found.
-- **Which decision/test is blocked:** Determining which methodologies control Conscious Cuts requirements and implementation constraints.
-- **Acceptable equivalent:** An authoritative path map or repository decision record.
-- **What can proceed without it:** Inventory of both path references and candidate code mapping.
-- **Human action requested:** Confirm the intended current directory and its authority.
 
 ## **11. State diff**
 

@@ -323,17 +323,6 @@ namespaces distinct.
                                                        implemented
   -------------------------------------------------------------------------------
 
-### Role/authority collision requiring human review
-
-Chapter 13 §13.4 and the new MARDS `AGENTS.md` state that the
-Coordinator has zero approval authority. The M0122 mandate assigns
-promotion authority to a human Operator/Commander, but
-`PromotionReceipt` in
-`packages/ca_runtime/src/ca_runtime/learning/models.py` hardcodes
-`responsibility="COORDINATOR"` and rejects other responsibility values.
-Do not silently map these role names. Record this as an authority
-collision for Auditor and human disposition.
-
 ## 7. New repository implementation reality
 
 `README.md` and `planning/STATUS.md` describe a bootstrap, not a
@@ -391,37 +380,6 @@ The prototype copy is exact: 239,372 bytes; SHA-256
 `ab8db4e92ed9d64f06bb21c2c5208247fb4de0cc399aa66bc6aac67c38314e41`; Git
 blob `f31faa003ee01ae69b2e8ba0dadcb793c91d7ea4`, matching the new repo.
 
-### 8.2 Stale old-repository navigation pointers
-
-Old `AGENTS.md` points to
-`docs/standards/01_OPERATION_CAVALIER_ACTIVATION_MANUAL.md`,
-`02_OAME_V2_ONTOLOGICAL_ACTIVATION_ENGINE.md`, `03_SYSTEM_TOPOLOGY.md`,
-`04_PRODUCT_REQUIREMENTS.md`, and `docs/cae/modernized_methodologies/`.
-Those exact paths are absent in the archive. The current active
-standards structure is `docs/standards/00_STANDARDS_ROUTER.md` plus
-`docs/standards/INDEX.yaml` (7 Acts, 49 chapters, 67 absorbed legacy
-slots and 39 rescued OVC cards). The old `03_SYSTEM_TOPOLOGY.md` exists
-only inside the legacy archive. This is a navigation/authority-pointer
-conflict, not a reason to guess which document should replace it.
-
-`docs/standards/ARCHITECTURE.md` declares itself ratified for the CAE
-system. That status does not automatically make it the MARDS target
-architecture.
-
-### 8.3 Module 20 package inconsistency
-
-The current GitHub tree does not contain
-`references/module20_candidate/`. The initial commit message explicitly
-says it excluded that directory. However, the README,
-`references/README.md`, source-authority README, M20 README and M20
-manifest claim the candidate package is present.
-`planning/module-catalogue.json` and
-`references/source-archive-manifest.json` correctly say it is not
-embedded/not currently verifiable. The original package SHA-256 is
-recorded in `governance/source_authority/SUPPLIED_SOURCE_SHA256SUMS.txt`
-as `29e5758e168d6f88513d29fae78b876ac334ef1e1c6906592cb6a28fa1289238`,
-but the ZIP itself is not in the current workspace.
-
 ### 8.4 PDO location/status inconsistency
 
 PDO-SPEC-001 v0.1.0 is present in the new repo at
@@ -449,11 +407,7 @@ manifests have no reconciled dependency edges. No 22-module implementation DAG e
 
 ## 11. Missing-source request list
 
-1.  **Module 20 candidate ZIP** --- please re-upload
-    `mdrds_module20_v0.1.0(1).zip`. The expected SHA-256 is recorded
-    above. The package is specifically needed to verify the claimed
-    partial implementation, schemas, tests and feasibility evaluator.
-2.  **Optional provenance check:** if byte-level validation of the
+1.  **Optional provenance check:** if byte-level validation of the
     separately supplied PDO original is required, provide the original
     file. The GitHub copy is readable, but the original supplied file is
     not present in the current upload workspace.

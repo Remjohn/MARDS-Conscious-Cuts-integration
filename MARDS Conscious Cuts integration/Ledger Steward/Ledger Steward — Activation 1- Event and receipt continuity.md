@@ -385,40 +385,6 @@ M043 also names the canonical transition ledger and state-runtime receipt path a
 
 This leaves M043's relationship to a future MARDS M22 unified event log unresolved.
 
-## **9. Authority and identity conflicts requiring your decision**
-
-There are two important seams. I am not selecting a winner.
-
-### **Seam A — one event log versus multiple persistence authorities**
-
-**Chapter 13 §13.3:**
-
-> From that single event log, project three distinct logical ledgers without building three separate databases.
-
-**M0116 §2 and §5:**
-
-M0116 directs that the Universal Decision Record extend the existing M0101 decision-record representation and storage path rather than creating a second decision ledger.
-
-**M043 §3:**
-
-M043 identifies the canonical transition ledger and state-runtime receipt path as runtime authority.
-
-These might be reconciled by one event log with specialized projections and references to other domain-authoritative records. However, the supplied implementation does not establish that relationship. Treating the stores as already unified would be unsupported.
-
-### **Seam B — current MARDS refinement receipt versus complete transformation continuity**
-
-**Current MARDS&#x20;**`schemas/refinement-receipt.schema.json`**:**
-
-It requires `receipt_id`, `task_id`, `stage`, input/output/source references, transformer ID/version, verification status/criteria and timestamp.
-
-**Chapter 13 §13.3:**
-
-It additionally expects sender/receiver roles, correlation reference, exact artifact/diff, evidence class, model/prompt/preference versions, authority, uncertainty, receiver-verified acceptance and typed handoff.
-
-The refinement receipt is a useful starting schema, but it does not yet represent the full continuity contract. Promoting it as complete would silently omit required information.
-
-**Ledger Steward disposition:** These seams are unresolved. I propose no reconciliation records, no schema promotion and no source-authority change.
-
 ## **10. Human decision packet**
 
 The following decisions should remain with you.
@@ -438,23 +404,7 @@ The following decisions should remain with you.
 
 **BLOCKED — SOURCE REQUIRED**
 
-**1. M043's governing Q42 authority**
-
-- Needed artifact: Complete Master Canon and Q42 decision.
-- Expected path: `docs/cae/cae_master_57_question_convergence_canon.md`, plus the exact Q42 decision text.
-- Why required: M043 makes it a primary authority for receipt semantics.
-- Blocks: Re-establishing the full authority for M043 and its relation to M22.
-- Acceptable equivalent: The exact current, owner-designated Q42 decision and Master Canon source.
-
-**2. Canonical transition ledger authority**
-
-- Needed artifact: The governing transition ledger and state-runtime receipt contract.
-- Expected paths: `packages/ca_runtime/src/ca_runtime/program_state_runtime.py`, `cae_program_state_transitions` schema/migrations, receipt hashing helpers and their tests, as named in M043.
-- Why required: M043 says these are the runtime authority.
-- Blocks: Establishing the precise relationship among state commits and receipt-chain records.
-- Acceptable equivalent: Exact current source files, migrations and corresponding contract/version record.
-
-**3. Preference Ledger contract**
+**1. Preference Ledger contract**
 
 - Needed artifact: The canonical PreferenceProfile schema, append semantics and persistence contract.
 - Expected subject: The source that defines profile identity, subject, scope, evidence status, validity periods, corrections, versioning and recalibration.
@@ -462,15 +412,7 @@ The following decisions should remain with you.
 - Blocks: Preference event identity and continuity reconciliation.
 - Acceptable equivalent: Owner-designated normative specification plus its actual schema and persistence implementation.
 
-**4. Actual ledger records**
-
-- Needed artifact: A bounded export or snapshot of existing events, receipts and the relevant store schemas.
-- Expected subject: Operational, Epistemic and Preference records, including representative state transitions and authorization/decision links.
-- Why required: Contracts and tests cannot establish the completeness of actual production history.
-- Blocks: Real record-level continuity, duplicate detection and source-to-receipt lineage verification.
-- Acceptable equivalent: Sanitized export preserving stable IDs, version fields, timestamps, hashes, predecessor references and scope boundaries.
-
-**5. M0095 operator disposition**
+**2. M0095 operator disposition**
 
 - Needed artifact: The actual operator decision record for M0095.
 - Expected subject: `APPROVE`, `APPROVE-WITH-LIMITATIONS` or `REJECT`, with the governing authority and timestamp.

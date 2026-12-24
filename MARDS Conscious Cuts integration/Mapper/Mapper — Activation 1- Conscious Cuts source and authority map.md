@@ -29,6 +29,8 @@ There are five distinct things in the supplied material. They should not be trea
 4. **ConsciousCuts MCP adapter:** a Python adapter that translates a CAE VideoEditProgram into commands for a separate native ConsciousCuts runtime, then checks the native timeline and records a receipt.
 5. **Conscious Activations Studio:** a separate supervisory surface that projects a canonical VideoEditProgram into a read-only timeline and compiles typed operator changes. Its current status explicitly says it has no live Pipeline command transport.
 
+**Architectural direction (confirmed by owner):** The MARDS architecture is a **Kernel + Plugins model**. Conscious Cuts will be built as a **plugin** on the MARDS kernel. Everything is built as a plugin — "build and plug and update independently." What is shared across plugins is the **intelligence principles and algorithms**, not the plugin implementations themselves. The old repo's PLG-* plugin cards (`plugin_card_tracker.html`, `plugin_card_status.html`) demonstrate this plugin card pattern.
+
 The current MARDS repository preserves the v7 HTML prototype but does **not** contain an integrated Conscious Cuts frontend, API or workflow implementation. Its application directories contain README placeholders.
 
 **The strongest reusable implementation is not just the HTML prototype. It is the combination of the prototype UI, Pipeline source and VEP services, CAE runtime coordinator, MCP adapter and Studio timeline projection.** However, I found no direct application call site invoking `self.conscious_cuts.handoff(...)`, and the native ConsciousCuts server source is not in the supplied archive at its documented location.

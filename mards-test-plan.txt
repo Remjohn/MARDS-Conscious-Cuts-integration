@@ -1,0 +1,63 @@
+Test plan: module dossier programme (20 steps).
+Made up for testing the tracker. Nothing here describes real MARDS work.
+
+Paste this whole file into "Paste plan from your agent".
+
+{steps: Module dossier programme (test)}
+{step: s1 | Mapper 1} Map the sources
+{need: Repository archive}
+{fill: My request}
+Map the sources for the 22-module analysis.
+{/fill}
+{step: s2 | Mapper 2} Map lineage and dependencies
+{need: s1}
+{step: s3 | Ledger Steward 1} Trace receipt contracts
+{need: s1}
+{parallel}
+{step: s4 | Auditor 1} Audit source authority
+{need: s2}
+{step: s5 | Classifier / Structurer 1} Classify module concepts
+{need: s2}
+{step: s6 | Classifier / Structurer 2} Crosswalk the schemas
+{need: s2}
+{/parallel}
+{me: m1} Decide the source authority order
+{need: s4}
+{step: s7 | Planner 1} Sequence the modules
+{need: s4}
+{need: s5}
+{need: s6}
+{step: s8 | Planner 2} Partition the parallel work
+{need: s7}
+{step: s9 | Coordinator 1} Build the task register
+{need: s8}
+{step: s10 | Executor / Synthesizer 1} Draft the Module 01 dossier
+{need: s9}
+{need: s3}
+{step: s11 | Verifier 1} Verify the Module 01 dossier
+{need: s10}
+{if fail: s10}
+{parallel}
+{step: s12 | Executor / Synthesizer 1} Draft the Module 20 case study
+{need: s9}
+{step: s13 | Executor / Synthesizer 1} Draft the concept crosswalk
+{need: s9}
+{/parallel}
+{step: s14 | Verifier 1} Verify the case study
+{need: s12}
+{if fail: s12}
+{step: s15 | Verifier 2} Challenge the crosswalk tests
+{need: s13}
+{if fail: s13}
+{step: s16 | Ledger Steward 2} Reconcile the records
+{need: s11}
+{need: s14}
+{need: s15}
+{step: s17 | Coordinator 2} Run the rework check
+{need: s16}
+{me: m2} Approve what moves forward
+{need: s16}
+{step: s18 | Auditor 2} Review the remaining risk
+{need: s17}
+{need: m2}
+{/steps}

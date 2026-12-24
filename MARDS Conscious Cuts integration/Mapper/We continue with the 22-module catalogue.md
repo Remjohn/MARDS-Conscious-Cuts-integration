@@ -15,7 +15,7 @@ My assessment: your ownership split is sound, with one important distinction.
 - M20: measurement, selection and constrained adaptation.
 - M22: experimentation feedback, governed learning and promotion.
 
-The missing lifecycle concerns—dataset preparation, experiment tracking, model versioning, training, deployment and rollback—should become an explicit **capability gap register and interface specification**. Then we can determine whether the existing modules can own them coherently.
+The missing lifecycle concerns—dataset preparation, experiment tracking, model versioning, training, deployment and rollback—are resolved: an explicit **capability gap register** will be created in the kernel. This is an owner decision (2026-12-24).
 
 One crucial distinction: these manifests describe mostly planned architecture, not completed implementation. We must audit both separately.
 

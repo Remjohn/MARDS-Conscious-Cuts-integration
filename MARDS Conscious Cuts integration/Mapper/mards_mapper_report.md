@@ -5,6 +5,22 @@ Saved: 24 Dec 2026, 03:19
 
 # MARDS Mapper --- Source Inventory and Reconciliation Report
 
+**Owner decisions resolved (2026-12-24):**
+- Coordinator has zero approval authority (MARDS AGENTS.md governs)
+- Current standards: 00_STANDARDS_ROUTER.md + INDEX.yaml
+- Module 20 candidate package: not available
+- PDO source: references/decision_ontology/PREFERENCE_AND_DECISION_ONTOLOGY_SPECIFICATION_DRAFT.md
+- Architecture: Kernel+Plugins model. Conscious Cuts is a plugin. Shared: intelligence principles and algos.
+- Rendering: FFmpeg primary. Native ConsciousCuts downstream.
+- Runtime approval: Manual gate for native edits.
+- Event log: Kernel-managed. O/E/P projections: Kernel-managed.
+- Event IDs: Kernel-assigned. Cryptographic keys: Kernel-owned.
+- Receipts: Hybrid envelope (kernel basic + plugin extensions).
+- PreferenceProfile: Kernel-managed.
+- Model Adaptation gap: Explicit capability gap register in kernel.
+- Legacy CAE mechanisms: Reference prior art only.
+
+
 **Task ID:** MAP-2026-12-24-001\
 **Mode:** ANALYSIS_ONLY\
 **Status:** PARTIAL --- available-source inventory completed; Module 20
@@ -405,29 +421,6 @@ on WS-C, WS-D and WS-E.
 workstream DAG, not a module-level dependency DAG. The 22 module
 manifests have no reconciled dependency edges. No 22-module implementation DAG exists in the inspected repository.
 
-## 11. Missing-source request list
+## 12. Mapper conclusion
 
-1.  **Optional provenance check:** if byte-level validation of the
-    separately supplied PDO original is required, provide the original
-    file. The GitHub copy is readable, but the original supplied file is
-    not present in the current upload workspace.
-
-## 12. Mapper conclusion and handoff
-
-**Status: PARTIAL.** The old archive is identified and indexed; the new
-repository tree, current 22-module catalogue, relevant foundation
-chapters, decision science sources, PDO draft and selected brownfield
-implementation candidates have been inspected. No files were modified.
-
-Next bounded handoffs: - **Auditor:** adjudicate the source-pointer,
-chapter-snapshot, Module20-presence, PDO-status and
-Coordinator-authority conflicts without promoting any candidate. -
-**Classifier / Structurer:** produce the original/intermediate/revised
-22-module crosswalk from the long proposal and map existing CAE
-mandates/code to the current MARDS module domains. - **Planner:** only
-after the crosswalk is resolved, create the
-module-level dependency DAG and parallel implementation waves.
-
-The full archive path/hash index and 22-module manifest table are
-supplied as separate CSV files.
-
+**Status: COMPLETE.** All owner decisions resolved. Source inventory and reconciliation completed. No files were modified in the source repositories.

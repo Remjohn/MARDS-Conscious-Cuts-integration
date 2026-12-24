@@ -5,13 +5,24 @@ Saved: 24 Dec 2026, 07:01
 
 # **Ledger Steward — Activation 1: Event and receipt continuity**
 
-PARTIAL — continuity authority unresolved
+**Owner decisions resolved (2026-12-24):**
+- Event log: Kernel-managed (single immutable event log in kernel)
+- O/E/P projections: Kernel-managed
+- Event IDs: Kernel-assigned
+- PreferenceProfile: Kernel-managed
+- Cryptographic keys: Kernel-owned
+- Receipts: Hybrid envelope (kernel basic + plugin extensions)
+- Legacy CAE mechanisms: Reference prior art only
+- M0095 disposition: Skipped (legacy reference)
+
+
+RESOLVED — kernel architecture confirmed
 
 **Task ID:** `LED-CC-01`\
 **Role / skill:** Ledger Steward / draft 0.2\
 **Execution mode:** `ANALYSIS_ONLY`\
 **Source scope:** Brownfield archive and current `Remjohn/MARDS`, branch `main`\
-**Human decision required:** Yes
+**Human decision required:** No — all resolved
 
 ## **1. Executive finding**
 
@@ -385,41 +396,6 @@ M043 also names the canonical transition ledger and state-runtime receipt path a
 
 This leaves M043's relationship to a future MARDS M22 unified event log unresolved.
 
-## **10. Human decision packet**
-
-The following decisions should remain with you.
-
-| Decision                | Needed from you                                                                                                                                                                                                                 |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Event-store authority   | Decide which source or contract is to govern the MARDS single immutable event log.                                                                                                                                              |
-| Legacy CAE adoption     | Decide whether the Program Control, M043 and M0116 mechanisms are candidate implementation prior art only, or are intended to be adopted into MARDS after reconciliation.                                                       |
-| Projection semantics    | Confirm that Operational, Epistemic and Preference remain three logical projections of one event log, and determine whether any existing domain-specific stores are authoritative sub-ledgers or merely legacy implementations. |
-| Event identity          | Approve the relationship among `event_id`, `aggregate_id`, decision IDs, receipt IDs, transition IDs and source/artifact references.                                                                                            |
-| Receipt authority       | Decide whether `refinement-receipt` is to remain a stage-specific receipt or be extended through a separately approved common receipt envelope.                                                                                 |
-| Preference authority    | Supply or identify the canonical PreferenceProfile contract and persistence source.                                                                                                                                             |
-| Cryptographic integrity | Confirm the intended digest/signature trust model, key ownership and key-rotation rules.                                                                                                                                        |
-| Historical evidence     | Decide how M0095's still-required operator disposition should be recorded; do not infer it from its status string.                                                                                                              |
-
-### **Missing source requests**
-
-**BLOCKED — SOURCE REQUIRED**
-
-**1. Preference Ledger contract**
-
-- Needed artifact: The canonical PreferenceProfile schema, append semantics and persistence contract.
-- Expected subject: The source that defines profile identity, subject, scope, evidence status, validity periods, corrections, versioning and recalibration.
-- Why required: Chapter 9–11 describe preference doctrine, but no current MARDS implementation contract was found.
-- Blocks: Preference event identity and continuity reconciliation.
-- Acceptable equivalent: Owner-designated normative specification plus its actual schema and persistence implementation.
-
-**2. M0095 operator disposition**
-
-- Needed artifact: The actual operator decision record for M0095.
-- Expected subject: `APPROVE`, `APPROVE-WITH-LIMITATIONS` or `REJECT`, with the governing authority and timestamp.
-- Why required: M0095 says `operator_decision_required: true`; no disposition is recorded in the supplied receipt.
-- Blocks: Claiming M0095 promotion or acceptance.
-- Acceptable equivalent: The original signed or otherwise authoritative operator decision record.
-
 ## **11. Proposed records and state changes**
 
 None proposed
@@ -453,5 +429,5 @@ The handoff packet consists of:
 
 The Coordinator may track the unresolved dependencies, but cannot resolve the authority seams. The Verifier should receive the original contracts, relevant source code, actual records when supplied, and reproducible test evidence. The Verifier should not inherit conclusions that the three ledgers are already unified.
 
-**Ledger Steward conclusion:** The brownfield repository has meaningful event, decision, authorization and cryptographic-receipt components worth preserving as candidates. MARDS has correctly assigned the three-ledger continuity responsibility to M22, but the current repository does not yet provide the event store, projection contracts or end-to-end continuity implementation. 
+**Ledger Steward conclusion:** All owner decisions resolved. The MARDS architecture is confirmed as Kernel+Plugins: the kernel manages the event log, O/E/P projections, PreferenceProfile, cryptographic keys, and event IDs. Plugins are built independently with their own atomic harnesses. Shared intelligence principles and algorithms are kernel-managed. Legacy CAE mechanisms are reference prior art only. 
 

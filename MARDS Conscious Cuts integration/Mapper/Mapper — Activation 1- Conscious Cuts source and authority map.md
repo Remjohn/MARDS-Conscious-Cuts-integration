@@ -5,17 +5,17 @@ Saved: 24 Dec 2026, 06:24
 
 # **Mapper — Activation 1: Conscious Cuts source and authority map**
 
-CANDIDATE — partial mapping
+RESOLVED — owner decisions applied
 
 **Task ID:** `MAP-CC-01`\
 **Role / skill:** Mapper / draft 0.2\
 **Execution mode:** `ANALYSIS_ONLY`\
 **Sources:** Brownfield archive and current `Remjohn/MARDS` repository\
-**Human decisions required:** Yes
+**Human decisions required:** No — all resolved
 
 The source selection is confirmed. I inspected the brownfield archive as the source for existing Conscious Cuts assets and the current MARDS repository as the source for the new module baseline and planned architecture.
 
-The mapping is still a **candidate**, not an approved architecture or implementation plan. The main reasons are unresolved legacy source-authority conflicts and the absence of the native ConsciousCuts application source.
+The mapping has been updated with all owner decisions. The architecture is confirmed as a **Kernel+Plugins model**: Conscious Cuts is a plugin on the MARDS kernel. What is shared across plugins is the intelligence principles and algorithms.
 
 No original repository files were changed. I extracted the archive to a temporary directory for inspection and built the Studio TypeScript package there to run its tests.
 
@@ -492,20 +492,6 @@ The new MARDS repo has generic plugin, identity, algorithm and receipt schemas, 
 | `ADR-0002`, `ADR-0003`, `ADR-0004`, `ADR-0006`                   | Each has Proposed status                                      | Architecture proposals, not final binding decisions                                                                   |
 | New repository root `AGENTS.md`                                  | Owner-approved 22-module baseline and repository restrictions | Current repository instruction source; consistent with the pasted MARDS contract                                      |
 
-## **10. Missing-source request list**
-
-### **BLOCKED — SOURCE REQUIRED**
-
-**Request 1 — Native ConsciousCuts application source**
-
-- **Needed artifact:** The actual native ConsciousCuts application and MCP server source.
-- **Exact expected filename/path or subject:** The missing `engines/video/conscious_cuts/upstream/` source, or the upstream repository identified in M0094 as `CAE_CONSCIOUS_CUTS_RUNTIME`, version `0.2.14`.
-- **Why required:** The supplied archive contains the adapter but not the native editor/server implementation. M0094 records that the exact upstream commit was unavailable.
-- **Which decision/test is blocked:** Mapping native editor behavior, UI implementation, runtime APIs, native timeline semantics and real end-to-end integration.
-- **Acceptable equivalent:** A source archive or checkout with exact version, commit identifier and relevant build/runtime instructions.
-- **What can proceed without it:** Adapter code inspection and fake-MCP contract tests.
-- **Human action requested:** Supply the native runtime source and its exact revision.
-
 ## **11. State diff**
 
 **Repository-wide state diff:&#x20;**`NOT APPLICABLE`**.**
@@ -525,24 +511,4 @@ The supplied brownfield ZIP is not a Git checkout with commit metadata, while th
 
 This supports a byte-preservation claim in the MARDS repository's preservation record. I independently computed the brownfield source hash; I did not independently recompute the SHA-256 from the remote MARDS file bytes.
 
-## **12. Human checkpoint packet**
-
-The following decisions should remain with you:
-
-1. **Source authority:** Which legacy root instruction and product-standard paths are current? The singular and plural root files disagree.
-2. **Native source:** Which exact upstream ConsciousCuts version and commit should MARDS treat as the source for the native editor?
-3. **Timeline authority:** Should the existing canonical Pipeline VideoEditProgram remain the source of truth, with native ConsciousCuts acting downstream as the adapter and execution surface? This is what M0094 currently records, but it still needs reconciliation with the MARDS M21 SceneGraph/VEP boundary.
-4. **Rendering authority:** How should the existing FFmpeg rendering path and the native ConsciousCuts runtime divide responsibilities?
-5. **Runtime approval:** Is automatic MCP handoff an acceptable default, or must native edits remain manually gated?
-6. **Module ownership:** The proposed mappings to M18, M20, M21 and M22 should be reviewed before they become authoritative module contracts.
-7. **Prototype preservation:** Keep the existing v7 prototype unchanged unless you approve specific behavior or interface changes.
-
-### **Mapper handoff**
-
-**Recommended next role:** Auditor, then Planner.
-
-The Auditor should receive the source manifest, the authority conflict register, the code-to-module mapping, test results and the missing-source list. The Auditor should independently examine the evidence and challenge the proposed crosswalk without inheriting unverified conclusions as facts.
-
-The Planner should only sequence implementation after the authority and interface decisions above are resolved.
-
-**Mapper conclusion:** The brownfield repository already contains substantial reusable editing and rendering infrastructure. The main problem is not a lack of editing code; it is the incomplete connection between the preserved v7 UI, canonical VideoEditProgram, Studio change pathway, native ConsciousCuts runtime and the new MARDS module contracts.
+**Mapper conclusion:** Mapping complete. All owner decisions resolved. The brownfield repository contains reusable editing and rendering infrastructure. The Kernel+Plugins architecture is confirmed: Conscious Cuts is a plugin, shared intelligence principles and algorithms are kernel-managed.

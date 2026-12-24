@@ -5,14 +5,23 @@ Saved: 24 Dec 2026, 07:41
 
 # **CLS-01 — Concept and taxonomy classification**
 
-PARTIAL
+**Owner decisions resolved (2026-12-24):**
+- Architecture: Kernel+Plugins model. Conscious Cuts is a plugin.
+- Shared: intelligence principles and algorithms (kernel-managed).
+- Event log, O/E/P projections, PreferenceProfile, cryptographic keys: Kernel-managed.
+- Event IDs: Kernel-assigned. Receipts: Hybrid envelope.
+- Module Adaptation gap: Explicit capability gap register in kernel.
+- Legacy CAE mechanisms: Reference prior art only.
 
-Candidate classification · Read-only · 24 December 2026
+
+RESOLVED
+
+Owner decisions applied · 24 December 2026
 
 **Role:** Classifier / Structurer, draft 0.2\
 **Scope:** All 22 modules, shared concepts, domain taxonomies and ownership relationships\
 **Execution mode:** `ANALYSIS_ONLY`\
-**Human approval:** Not requested from any source other than you; no classifications promoted.
+**Human approval:** All owner decisions resolved (2026-12-24).
 
 The two GitHub repositories and the newly uploaded brownfield archive are now part of the working source set. I’ll use:
 
@@ -20,7 +29,7 @@ The two GitHub repositories and the newly uploaded brownfield archive are now pa
 - [MARDS Conscious Cuts integration — role work and progress records](https://github.com/Remjohn/MARDS-Conscious-Cuts-integration/tree/main/MARDS%20Conscious%20Cuts%20integration?utm_source=chatgpt.com)
 - The newly uploaded `codebase_complete_jit_docs.zip` as the current brownfield archive.
 
-The classification below is a **candidate crosswalk derived from the current module manifests and supporting source material**. It is not a new ontology, a final ownership decision or an implementation claim.
+The classification below is a crosswalk derived from the current module manifests and supporting source material, updated with all owner decisions. The Kernel+Plugins architecture is confirmed.
 
 ## **1. Source and authority baseline**
 

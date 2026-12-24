@@ -3,7 +3,7 @@
 Step: s1, Map all supplied source material and establish the module catalogue
 Saved: 24 Dec 2026, 03:19
 
-Understood. **We continue with the 22-module catalogue.** These two capabilities stay visible in the audit, but neither becomes M23 or M24.
+Understood. **We continue with the 22-module catalogue.** These two capabilities stay visible in the audit,.
 
 My assessment: your ownership split is sound, with one important distinction.
 

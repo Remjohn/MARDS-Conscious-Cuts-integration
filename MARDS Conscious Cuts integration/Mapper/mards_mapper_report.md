@@ -8,10 +8,7 @@ Saved: 24 Dec 2026, 03:19
 **Task ID:** MAP-2026-12-24-001\
 **Mode:** ANALYSIS_ONLY\
 **Status:** PARTIAL --- available-source inventory completed; Module 20
-package verification and M23/M24 identity resolution remain blocked.\
-**Scope confirmation:** The owner confirmed 24 as the intended programme
-scope and 22 as the existing catalogue to investigate. This report does
-not invent M23 or M24.
+package verification remain blocked.\
 
 ## 1. Task setup and evidence rules
 
@@ -78,7 +75,6 @@ the archive identity matches.
 
   Module directories                  M01--M22 only
 
-  M23/M24 directories                 None
 
   History                             One initial commit; no earlier commit history available
   ---------------------------------------------------------------------------------------------------------------------------
@@ -233,7 +229,7 @@ crosswalk as future work.
 The proposal also says Activation Intent Lineage is cross-cutting, not a
 23rd module, and that the Vectorial Multi-Dimensional Representation &
 Decision Doctrine is an upstream shared foundation, not a 23rd creative
-module. These statements do not define M23 or M24.
+module.
 
 ## 5. What the sources support about the two capabilities
 
@@ -257,7 +253,7 @@ Measurement & Dependency-Aware Solving - M22 Data Refinement POD,
 Verification & Governed Learning
 
 The capability is clearly supported as an architectural requirement. The
-sources do not identify it as a separate M23 or M24 module.
+
 
 ### Model Adaptation / Optimization
 
@@ -360,7 +356,7 @@ complete implementation.
     `planning/STATUS.md`.
 
 The Conscious Cuts first slice is a proposed integration proof, not a
-substitute for the owner's full 24-module programme scope.
+substitute for the owner's full 22-module programme scope.
 
 ## 8. Source integrity and authority conflicts
 
@@ -437,25 +433,6 @@ the source archive manifest. However, `planning/module-catalogue.json`
 still says the exact standalone filename was not found, despite the file
 being present in the current new repo.
 
-## 9. 24-module scope finding
-
--   The owner has confirmed 24 as the intended programme scope.
--   The old archive contains no source defining MARDS M23 or M24, and no
-    explicit "24-module" or "24 modules" architecture statement was
-    found.
--   The new repo has M01--M22 only.
--   M23/M24-like references in the old archive are unrelated
-    mandate/university numbering, not definitions of MARDS modules.
--   The two named capabilities (Data/Experiment Readiness and Model
-    Adaptation/Optimization) are described in Chapters 12--13 and
-    overlap the current M20/M22 responsibilities. The sources do not say
-    they are M23 and M24.
-
-Therefore, the 24-module scope is an owner-confirmed target, but only 22
-module identities are source-supported at this point. Do not create two
-placeholder modules or assign those capability names to M23/M24 without
-the missing source or an explicit owner decision.
-
 ## 10. Dependency and parallelism status
 
 `governance/agent_pod/workstreams.json` defines seven workstreams and
@@ -468,8 +445,7 @@ on WS-C, WS-D and WS-E.
 
 `planning/DEPENDENCY_RULES.md` confirms this sequencing. This is a
 workstream DAG, not a module-level dependency DAG. The 22 module
-manifests have no reconciled dependency edges. No 24-module
-implementation DAG exists in the inspected repository.
+manifests have no reconciled dependency edges. No 22-module implementation DAG exists in the inspected repository.
 
 ## 11. Missing-source request list
 
@@ -477,12 +453,7 @@ implementation DAG exists in the inspected repository.
     `mdrds_module20_v0.1.0(1).zip`. The expected SHA-256 is recorded
     above. The package is specifically needed to verify the claimed
     partial implementation, schemas, tests and feasibility evaluator.
-2.  **M23 and M24 source definitions** --- provide the authoritative
-    source(s) identifying their names, purpose, responsibilities,
-    ownership, inputs/outputs and dependencies, or confirm that the two
-    named capabilities are cross-cutting capabilities rather than two
-    additional modules.
-3.  **Optional provenance check:** if byte-level validation of the
+2.  **Optional provenance check:** if byte-level validation of the
     separately supplied PDO original is required, provide the original
     file. The GitHub copy is readable, but the original supplied file is
     not present in the current upload workspace.
@@ -500,7 +471,7 @@ Coordinator-authority conflicts without promoting any candidate. -
 **Classifier / Structurer:** produce the original/intermediate/revised
 22-module crosswalk from the long proposal and map existing CAE
 mandates/code to the current MARDS module domains. - **Planner:** only
-after the crosswalk and 24-module identity gap are resolved, create the
+after the crosswalk is resolved, create the
 module-level dependency DAG and parallel implementation waves.
 
 The full archive path/hash index and 22-module manifest table are

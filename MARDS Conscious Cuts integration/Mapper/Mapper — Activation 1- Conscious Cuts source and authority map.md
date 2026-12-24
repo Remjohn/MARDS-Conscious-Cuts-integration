@@ -71,7 +71,6 @@ The current MARDS source-authority records identify an archive under a different
 | Commit date             | 2026-12-24 03:08:52 UTC                    |
 | Files in recursive tree | 183                                        |
 | Module directories      | M01–M22                                    |
-| M23 / M24               | Not present                                |
 
 The current repository records the 22-module catalogue as the **owner-approved working baseline**. Its module specifications, contracts, implementation status and production readiness remain separate questions.
 
